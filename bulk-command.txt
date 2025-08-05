@@ -1,0 +1,4 @@
+set name1 "Dadang"
+set name2 "Dudung"
+set name3 "Diding"
+set name4 "Dedeng"
